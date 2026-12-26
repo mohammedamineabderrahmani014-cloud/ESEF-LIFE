@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ESEF LIFE, portail universitaire interactif de demonstration">
+  <title>ESEF LIFE - Explore Your University</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="ESEF LIFE accueil">
+        <span class="brand-mark">E</span>
+        <span><strong>ESEF LIFE</strong><small>Explore Your University</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav">Menu</button>
+      <nav class="primary-nav" id="primaryNav">
+        <a href="#accueil" class="active">Accueil</a>
+        <a href="#apropos">A propos</a>
+        <a href="#formations">Formations</a>
+        <a href="#vie">Vie etudiante</a>
+        <a href="#evenements">Evenements</a>
+        <a href="#bibliotheque">Bibliotheque</a>
+        <a href="#clubs">Clubs</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Activer le mode sombre">Mode sombre</button>
+        <a class="button button-small" href="#inscription">S'inscrire</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">L'universite autrement</span>
+          <h1>Explore Your <em>University</em></h1>
+          <p>Decouvrez l'ESEF, ses formations, ses espaces, ses activites et toutes les ressources pour vivre une experience universitaire reussie.</p>
+          <div class="hero-actions">
+            <a class="button" href="#formations">Explorer les formations</a>
+            <a class="text-link" href="#vie">Decouvrir la vie etudiante</a>
+          </div>
+          <div class="live-meta">
+            <strong id="liveDate">Date</strong>
+            <span id="liveClock">00:00:00</span>
+          </div>
+        </div>
+        <div class="hero-art reveal">
+          <div class="hero-ring"></div>
+          <img src="images/campus.svg" alt="Illustration illustrative d'une etudiante sur un campus">
+          <div class="hero-chip chip-one"><strong>Apprendre</strong></div>
+          <div class="hero-chip chip-two"><strong>Partager</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="apropos">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="eyebrow">A propos de l'ESEF</span><h2>Une ecole ouverte sur l'avenir</h2></div>
+          <p>L'ESEF est presentee ici comme un espace dedie aux metiers de l'education et de la formation.</p>
+        </div>
+        <div class="about-grid">
+          <article class="about-card reveal"><span>01</span><h3>Objectif</h3><p>Accompagner les futurs professionnels de l'enseignement et de la formation.</p></article>
+          <article class="about-card reveal"><span>02</span><h3>Environnement</h3><p>Promouvoir les echanges, la recherche et les pratiques de terrain.</p></article>
+          <article class="about-card reveal"><span>03</span><h3>Missions</h3><p>Developper les connaissances, les competences et la responsabilite citoyenne.</p></article>
+        </div>
+        <p class="disclaimer"><strong>Information pedagogique :</strong> les parcours et indications administratives de cette maquette doivent etre verifies aupres de l'ESEF concernee.</p>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="formations">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="eyebrow">Parcours academiques</span><h2>Les formations</h2></div>
+          <p>Les parcours suivants sont des exemples illustratifs, pas une liste officielle.</p>
+        </div>
+        <div class="search-row reveal">
+          <label for="formationSearch">Rechercher une formation</label>
+          <input id="formationSearch" type="search" placeholder="Exemple : education">
+        </div>
+        <div class="filter-bar reveal">
+          <button class="filter-button active" type="button" data-filter="all" data-target="formations" aria-pressed="true">Toutes</button>
+          <button class="filter-button" type="button" data-filter="enseignement" data-target="formations" aria-pressed="false">Enseignement</button>
+          <button class="filter-button" type="button" data-filter="education" data-target="formations" aria-pressed="false">Education</button>
+          <button class="filter-button" type="button" data-filter="formation" data-target="formations" aria-pressed="false">Formation</button>
+        </div>
+        <div class="card-grid" id="formationGrid">
+          <article class="content-card reveal" data-category="enseignement" data-search="enseignement didactique pedagogie">
+            <span class="card-kicker">Exemple</span><h3>Enseignement et didactique</h3>
+            <p>Preparation des cours, methodes d'apprentissage et accompagnement des eleves.</p>
+            <button class="details-button" type="button" data-details="formation1">Voir les details</button>
+            <div class="details-panel" id="formation1" hidden><p>Modules illustratifs : pedagogie generale, didactique, evaluation et stages de terrain.</p></div>
+          </article>
+          <article class="content-card reveal" data-category="education" data-search="education sciences apprentissage">
+            <span class="card-kicker">Exemple</span><h3>Sciences de l'education</h3>
+            <p>Etude des apprentissages, des institutions et des pratiques educatives.</p>
+            <button class="details-button" type="button" data-details="formation2">Voir les details</button>
+            <div class="details-panel" id="formation2" hidden><p>Modules illustratifs : psychologie educative, societe, inclusion et recherche.</p></div>
+          </article>
+          <article class="content-card reveal" data-category="formation" data-search="formation accompagnement adulte">
+            <span class="card-kicker">Exemple</span><h3>Formation et accompagnement</h3>
+            <p>Conception d'activites pedagogiques adaptees a differents publics.</p>
+            <button class="details-button" type="button" data-details="formation3">Voir les details</button>
+            <div class="details-panel" id="formation3" hidden><p>Modules illustratifs : conception, animation, accompagnement et gestion de projet.</p></div>
+          </article>
+        </div>
+        <p class="empty-message" id="formationEmpty" hidden>Aucune formation ne correspond a votre recherche.</p>
+      </div>
+    </section>
+
+    <section class="section" id="vie">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="eyebrow">Vivre au campus</span><h2>Vie quotidienne des etudiants</h2></div>
+          <p>Apprendre, echanger, se detendre et participer a la vie universitaire.</p>
+        </div>
+        <div class="life-grid">
+          <article class="life-card reveal"><h3>Espaces d'apprentissage</h3><p>Salles, bibliotheque, espaces numeriques et lieux de travail collaboratif.</p></article>
+          <article class="life-card reveal"><h3>Experiences communes</h3><p>Projets collectifs, soutenances, ateliers et rencontres avec les enseignants.</p></article>
+          <article class="life-card reveal"><h3>Equilibre personnel</h3><p>Organisation du temps, sport, culture et soutien entre pairs.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="evenements">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="eyebrow">Agenda</span><h2>Evenements et actualites</h2></div>
+          <p>Toutes les annonces ci-dessous sont des exemples clairement identifies.</p>
+        </div>
+        <div class="search-row reveal">
+          <label for="eventSearch">Rechercher un evenement</label>
+          <input id="eventSearch" type="search" placeholder="Exemple : conference">
+        </div>
+        <div class="filter-bar reveal">
+          <button class="filter-button active" type="button" data-filter="all" data-target="events" aria-pressed="true">Tous</button>
+          <button class="filter-button" type="button" data-filter="conference" data-target="events" aria-pressed="false">Conferences</button>
+          <button class="filter-button" type="button" data-filter="scientifique" data-target="events" aria-pressed="false">Scientifiques</button>
+          <button class="filter-button" type="button" data-filter="culture" data-target="events" aria-pressed="false">Culturels</button>
+        </div>
+        <div class="event-grid" id="eventGrid">
+          <article class="event-card reveal" data-category="conference" data-search="conference pedagogie exemple">
+            <span class="event-date"><strong>18</strong> Jan</span>
+            <div><span class="card-kicker">Exemple</span><h3>Conference : innover en pedagogie</h3><p>Presentation illustrative sur les nouvelles pratiques educatives.</p><button class="details-button" type="button" data-details="event1">Voir les details</button></div>
+            <div class="details-panel" id="event1" hidden><p>Horaire exemple : 14 h 00. Lieu a confirmer. Inscription officielle : aucune.</p></div>
+          </article>
+          <article class="event-card reveal" data-category="scientifique" data-search="journee scientifique recherche exemple">
+            <span class="event-date"><strong>25</strong> Fev</span>
+            <div><span class="card-kicker">Exemple</span><h3>Journee scientifique etudiante</h3><p>Affichage de projets et discussion autour de la recherche.</p><button class="details-button" type="button" data-details="event2">Voir les details</button></div>
+            <div class="details-panel" id="event2" hidden><p>Horaire exemple : 09 h 30. Programme a confirmer aupres de l'ESEF.</p></div>
+          </article>
+          <article class="event-card reveal" data-category="culture" data-search="culture festival talents exemple">
+            <span class="event-date"><strong>12</strong> Mar</span>
+            <div><span class="card-kicker">Exemple</span><h3>Festival des talents culturels</h3><p>Scene illustrative pour la musique, le theatre et les arts.</p><button class="details-button" type="button" data-details="event3">Voir les details</button></div>
+            <div class="details-panel" id="event3" hidden><p>Evenement fictif cree pour la demonstration du projet. Pas de reservation possible.</p></div>
+          </article>
+        </div>
+        <p class="empty-message" id="eventEmpty" hidden>Aucun evenement ne correspond a votre recherche.</p>
+      </div>
+    </section>
+
+    <section class="section" id="bibliotheque">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="eyebrow">Ressources</span><h2>Bibliotheque</h2></div>
+          <p>Recherchez une ressource pedagogique illustrative.</p>
+        </div>
+        <div class="search-row reveal">
+          <label for="librarySearch">Rechercher un livre ou une categorie</label>
+          <input id="librarySearch" type="search" placeholder="Exemple : methode">
+        </div>
+        <div class="resource-grid" id="libraryGrid">
+          <article class="resource-card reveal" data-search="pedagogie methode apprentissage"><h3>Methodes d'apprentissage</h3><p>Categorie : Pedagogie</p><small>Ressource exemple</small></article>
+          <article class="resource-card reveal" data-search="psychologie education eleve"><h3>Psychologie educative</h3><p>Categorie : Sciences humaines</p><small>Ressource exemple</small></article>
+          <article class="resource-card reveal" data-search="recherche methodologie memoire"><h3>Methodologie de recherche</h3><p>Categorie : Recherche</p><small>Ressource exemple</small></article>
+          <article class="resource-card reveal" data-search="numerique technologie education"><h3>Outils numeriques educatifs</h3><p>Categorie : Numerique</p><small>Ressource exemple</small></article>
+        </div>
+        <p class="empty-message" id="libraryEmpty" hidden>Aucune ressource ne correspond a cette recherche.</p>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="clubs">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="eyebrow">S'engager</span><h2>Clubs et activites</h2></div>
+          <p>Decouvrez les types de clubs possibles dans une vie universitaire active.</p>
+        </div>
+        <div class="card-grid">
+          <article class="content-card reveal"><span class="card-kicker">Scientifique</span><h3>Club recherche</h3><p>Ateliers, projets et presentations autour des sciences de l'education.</p></article>
+          <article class="content-card reveal"><span class="card-kicker">Culturel</span><h3>Club lecture et theatre</h3><p>Club d'ecriture, lecture partagee et activites artistiques.</p></article>
+          <article class="content-card reveal"><span class="card-kicker">Sportif</span><h3>Club sport et bien-etre</h3><p>Activites collectives, marche et exercices pour garder l'equilibre.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="conseils">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="eyebrow">Reussir ses etudes</span><h2>Conseils aux etudiants</h2></div>
+          <p>De petites habitudes peuvent faciliter chaque semestre.</p>
+        </div>
+        <div class="tips-grid">
+          <article class="tip-card reveal"><h3>Planifier</h3><p>Divisez les devoirs en petites etapes et preparez un emploi du temps realiste.</p></article>
+          <article class="tip-card reveal"><h3>Reviser</h3><p>Alternez lecture, fiches, exercices et pauses courtes pour mieux retenir.</p></article>
+          <article class="tip-card reveal"><h3>Se preparer</h3><p>Commencez les revisions a l'avance et verifiez les exigences de chaque examen.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="inscription">
+      <div class="container registration-grid">
+        <div class="registration-copy reveal">
+          <span class="eyebrow">Espace etudiant</span>
+          <h2>Inscription de demonstration</h2>
+          <p>Ce formulaire simule une inscription dans votre navigateur. Aucune donnée n'est envoyée ni enregistree.</p>
+          <aside class="privacy-note"><strong>Confidentialite :</strong> aucun mot de passe n'est conserve ou transmis.</aside>
+        </div>
+        <form class="form-card reveal" id="registrationForm" novalidate>
+          <div class="form-grid">
+            <div class="field"><label for="fullName">Nom et prenom</label><input id="fullName" type="text" required minlength="3" placeholder="Exemple : Lina Amrani"><small class="field-error" id="fullNameError"></small></div>
+            <div class="field"><label for="studentEmail">Adresse e-mail</label><input id="studentEmail" type="email" required placeholder="nom@exemple.com"><small class="field-error" id="studentEmailError"></small></div>
+            <div class="field"><label for="phone">Telephone</label><input id="phone" type="tel" required placeholder="+212 600 000 000"><small class="field-error" id="phoneError"></small></div>
+            <div class="field"><label for="program">Filiere</label><select id="program" required><option value="">Choisir</option><option>Enseignement (exemple)</option><option>Sciences de l'education (exemple)</option><option>Formation (exemple)</option></select><small class="field-error" id="programError"></small></div>
+            <div class="field"><label for="level">Niveau d'etudes</label><select id="level" required><option value="">Choisir</option><option>Premiere annee</option><option>Deuxieme annee</option><option>Troisieme annee</option></select><small class="field-error" id="levelError"></small></div>
+            <div class="field"><label for="password">Mot de passe</label><div class="password-wrap"><input id="password" type="password" required minlength="8" placeholder="8 caracteres minimum"><button class="password-toggle" type="button" data-password="password">Afficher</button></div><small class="field-error" id="passwordError"></small></div>
+            <div class="field"><label for="confirmPassword">Confirmation</label><div class="password-wrap"><input id="confirmPassword" type="password" required><button class="password-toggle" type="button" data-password="confirmPassword">Afficher</button></div><small class="field-error" id="confirmPasswordError"></small></div>
+          </div>
+          <label class="consent"><input id="consent" type="checkbox" required><span>Je comprends qu'il s'agit d'une simulation.</span></label>
+          <small class="field-error" id="consentError"></small>
+          <button class="button submit-button" type="submit">Valider la demonstration</button>
+          <p class="form-status" id="registrationStatus"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="galerie">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="eyebrow">Images</span><h2>Galerie du campus</h2></div>
+          <p>Illustrations originales pour donner une atmosphere universitaire.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item reveal"><img src="images/campus.svg" alt="Illustration de campus"><span>Apprendre ensemble</span></div>
+          <div class="gallery-item reveal"><img src="images/library.svg" alt="Illustration de bibliotheque"><span>Lire et progresser</span></div>
+          <div class="gallery-item reveal"><img src="images/community.svg" alt="Illustration d'activite collective"><span>Partager ses idees</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal"><span class="eyebrow">Nous contacter</span><h2>Une question ?</h2><p>Le formulaire ci-dessous est une simulation. Les coordonnees officielles doivent etre confirmees.</p></div>
+        <form class="form-card reveal" id="contactForm" novalidate>
+          <div class="field"><label for="contactName">Nom</label><input id="contactName" type="text" required minlength="3"><small class="field-error" id="contactNameError"></small></div>
+          <div class="field"><label for="contactEmail">Adresse e-mail</label><input id="contactEmail" type="email" required><small class="field-error" id="contactEmailError"></small></div>
+          <div class="field"><label for="contactSubject">Sujet</label><input id="contactSubject" type="text" required minlength="3"><small class="field-error" id="contactSubjectError"></small></div>
+          <div class="field"><label for="contactMessage">Message</label><textarea id="contactMessage" required minlength="10" rows="5"></textarea><small class="field-error" id="contactMessageError"></small></div>
+          <button class="button" type="submit">Verifier le message</button>
+          <p class="form-status" id="contactStatus"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#accueil"><span class="brand-mark">E</span><span><strong>ESEF LIFE</strong><small>Explore Your University</small></span></a>
+      <p>Projet pedagogique - maquette HTML, CSS et JavaScript.</p>
+      <a href="#top" class="footer-link">Retour en haut</a>
+    </div>
+  </footer>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Retour en haut">Haut</button>
+</body>
+</html>
